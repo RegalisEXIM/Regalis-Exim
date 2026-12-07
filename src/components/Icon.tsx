@@ -16,6 +16,8 @@ const P: Record<string, React.ReactNode> = {
   arrowCircle: <><circle cx="12" cy="12" r="9.5" /><path d="M7.5 12h8.5M12.5 8.5 16 12l-3.5 3.5" /></>,
   // Specification sheet with check-marked lines and an award rosette
   specAward: <><path d="M12.5 21H5a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h9l4 4v2.4" /><path d="M14 3v4h4" /><path d="M7 6.8h4.5" /><path d="M6.2 10.6l1 1 1.7-2M10.6 10.8h3.4M6.2 14.4l1 1 1.7-2M10.6 14.6h2M6.2 18.2l1 1 1.7-2M10.6 18.4h1.6" /><path d="M17.6 11.55Q18.79 10.94 19.39 12.13Q20.71 12.34 20.5 13.66Q21.45 14.6 20.5 15.54Q20.71 16.86 19.39 17.07Q18.79 18.26 17.6 17.65Q16.41 18.26 15.81 17.07Q14.49 16.86 14.7 15.54Q13.75 14.6 14.7 13.66Q14.49 12.34 15.81 12.13Q16.41 10.94 17.6 11.55Z" /><path d="M17.6 13.15L18.02 14.12L19.07 14.22L18.28 14.92L18.51 15.95L17.6 15.42L16.69 15.95L16.92 14.92L16.13 14.22L17.18 14.12Z" /><path d="M16 17.9l-.9 4.4 2.5-1.3 2.5 1.3-.9-4.4" /></>,
+  // Clear communication: two speech bubbles, one with dots, and a check badge
+  chatCheck: <><path d="M4.5 3h10a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H8.6l-3.4 3.3V13h-.7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z" /><circle cx="6.1" cy="8" r="0.55" /><circle cx="9.5" cy="8" r="0.55" /><circle cx="12.9" cy="8" r="0.55" /><path d="M16.5 7.4h2.6a2 2 0 0 1 2 2v2.4M9.9 13v2.1a2 2 0 0 0 2 2h.5v3l3-3" /><circle cx="18.4" cy="17.4" r="3.3" /><path d="M16.9 17.5l1 1 2-2.2" /></>,
   leaf: <><path d="M5 19c0-8 5-14 15-15-1 10-7 15-15 15z" /><path d="M5 19 14 10" /></>,
   sprout: <><path d="M12 21v-8" /><path d="M12 13c0-4-3-6-7-6 0 4 3 6 7 6zM12 11c0-4 3-7 7-7 0 4-3 7-7 7z" /></>,
   ship: <><path d="M3 15l2 5h14l2-5-9-3-9 3z" /><path d="M6 13V8h12v5M12 4v4M9 8V6h6v2" /></>,
