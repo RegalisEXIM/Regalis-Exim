@@ -67,7 +67,7 @@ async function loadSnapshot(): Promise<Snapshot> {
 }
 
 /** All public content, cached until something is changed in the admin panel. */
-export const getSnapshot = unstable_cache(loadSnapshot, ["site-snapshot-v23"], { tags: [CONTENT_TAG], revalidate: 3600 });
+export const getSnapshot = unstable_cache(loadSnapshot, ["site-snapshot-v24"], { tags: [CONTENT_TAG], revalidate: 3600 });
 
 export async function getSettings() {
   return (await getSnapshot()).settings;
