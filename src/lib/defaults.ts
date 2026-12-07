@@ -392,7 +392,7 @@ export const defaultPages: PageSeed[] = [
         data: {
           title: "From the Fields of Gujarat to Kitchens Around the World",
           text: "Whole cumin seeds from Unjha, cleaned to specification and shipped from Mundra.",
-          image: IMG.banner,
+          image: "/images/banner-cumin-texture.jpg",
           height: "md",
         },
       },
