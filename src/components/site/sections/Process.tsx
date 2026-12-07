@@ -34,6 +34,7 @@ export default function Process({ d }: { d: Record<string, any> }) {
             </div>
           </div>
           <div className="img">{s.image ? <img src={s.image} alt={s.title} /> : null}</div>
+          {d.decorImage ? <img className="step-seed" src={d.decorImage} alt="" aria-hidden="true" /> : null}
         </div>
       </div>
     </section>

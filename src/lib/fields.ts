@@ -29,6 +29,7 @@ export const SECTION_TYPES: Record<string, SectionDef> = {
       cta("primaryCta", "Primary button"),
       cta("secondaryCta", "Secondary button"),
       { name: "backgroundImage", label: "Background image", type: "image" },
+      { name: "decorImage", label: "Floating seed image around the featured card (leave empty to hide)", type: "image" },
       { name: "facts", label: "Quick facts", type: "list", titleField: "value", fields: [
         { name: "value", label: "Value", type: "text" },
         { name: "label", label: "Label", type: "text" },
@@ -61,9 +62,10 @@ export const SECTION_TYPES: Record<string, SectionDef> = {
       { name: "bullets", label: "Checklist", type: "list", titleField: "text", fields: [{ name: "text", label: "Text", type: "text" }] },
       { name: "image", label: "Image", type: "image" },
       { name: "imageShape", label: "Image shape", type: "select", options: [
-        { value: "seed", label: "Seed shape (split)" }, { value: "rounded", label: "Rounded corners" }, { value: "arch", label: "Arch" },
+        { value: "seed", label: "Cumin leaf (cut bands)" }, { value: "rounded", label: "Rounded corners" }, { value: "arch", label: "Arch" },
       ] },
       { name: "badgeText", label: "Round badge text on image (optional)", type: "text" },
+      { name: "badgeImage", label: "Round badge logo (optional, shown above the text)", type: "image" },
       { name: "reverse", label: "Image on the right", type: "boolean" },
       { name: "background", label: "Background", type: "select", options: [
         { value: "white", label: "White" }, { value: "mint", label: "Soft mint" }, { value: "dark", label: "Dark green" },
@@ -101,7 +103,7 @@ export const SECTION_TYPES: Record<string, SectionDef> = {
       ] },
       { name: "columns", label: "Cards per row", type: "select", options: [{ value: "2", label: "2" }, { value: "3", label: "3" }, { value: "4", label: "4" }] },
       { name: "items", label: "Cards", type: "list", titleField: "title", fields: [
-        { name: "icon", label: "Icon", type: "icon" }, { name: "title", label: "Title", type: "text" }, { name: "text", label: "Text", type: "textarea" },
+        { name: "icon", label: "Icon", type: "icon" }, { name: "iconImage", label: "Icon image (optional, replaces the icon)", type: "image" }, { name: "title", label: "Title", type: "text" }, { name: "text", label: "Text", type: "textarea" },
         { name: "href", label: "Link (optional)", type: "url" },
       ] },
     ],
@@ -127,6 +129,7 @@ export const SECTION_TYPES: Record<string, SectionDef> = {
       { name: "eyebrow", label: "Small heading", type: "text" },
       { name: "title", label: "Heading", type: "text" },
       { name: "text", label: "Intro text", type: "textarea" },
+      { name: "decorImage", label: "Floating seed image on the step panel (leave empty to hide)", type: "image" },
       { name: "steps", label: "Steps", type: "list", titleField: "title", fields: [
         { name: "title", label: "Title", type: "text" }, { name: "text", label: "Text", type: "textarea" },
         { name: "tag", label: "Small tag line", type: "text" }, { name: "image", label: "Image", type: "image" },

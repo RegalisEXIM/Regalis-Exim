@@ -4,7 +4,8 @@ import type { Faq, Menu, Page, Post, Product, Section, SiteSettings } from "./ty
 
 const IMG = {
   hero: "/images/hero-cumin.jpg",
-  about: "/images/about-cumin.jpg",
+  heroBg: "/images/hero-cumin-green.jpg",
+  about: "/images/about-cumin-golden.jpg",
   banner: "/images/banner-cumin.jpg",
   texture: "/images/texture-cumin.jpg",
   p1: "/images/product-sortex.jpg",
@@ -14,7 +15,7 @@ const IMG = {
 export const defaultSettings: SiteSettings = {
   siteName: "Regalis",
   siteNameAccent: "Exim",
-  logoUrl: "/images/logo.svg",
+  logoUrl: "/images/logo-r.png",
   logoSubtext: "Cumin Seed Exporters · India",
   tagline: "Export-grade cumin seeds from Unjha, Gujarat, shipped worldwide from Mundra Port.",
   footerAbout:
@@ -38,7 +39,7 @@ export const defaultSettings: SiteSettings = {
   metaDescription:
     "Regalis Exim exports machine-cleaned and Sortex-cleaned cumin seeds (99% and 99.5% purity) from Unjha, Gujarat, shipped FCL or LCL from Mundra Port.",
   ogImage: IMG.hero,
-  faviconUrl: "/images/logo.svg",
+  faviconUrl: "/images/favicon-r.png",
   colorPrimary: "#1f3d2c",
   colorPrimaryDark: "#16301f",
   colorAccent: "#b38b45",
@@ -273,7 +274,8 @@ export const defaultPages: PageSeed[] = [
           text: "Export-grade whole cumin seeds sourced from Unjha, India's cumin trading hub, cleaned to buyer specification and shipped FCL or LCL from Mundra Port.",
           primaryCta: { label: "Request a Quote", href: "/contact" },
           secondaryCta: { label: "Explore Products", href: "/products" },
-          backgroundImage: IMG.hero,
+          backgroundImage: IMG.heroBg,
+          decorImage: "/images/cumin-seed.webp",
           facts: [
             { value: "99.5% Purity", label: "Sortex-cleaned grade" },
             { value: "10–50 kg", label: "Jute & PP bags" },
@@ -319,6 +321,7 @@ export const defaultPages: PageSeed[] = [
           image: IMG.about,
           imageShape: "seed",
           badgeText: "Regalis Exim",
+          badgeImage: "/images/r-mark.png",
           reverse: false,
           background: "white",
           buttons: [
@@ -346,13 +349,13 @@ export const defaultPages: PageSeed[] = [
         data: {
           eyebrow: "What we do",
           title: "From Market Yard to Your Port",
-          image: IMG.texture,
+          image: IMG.about,
           theme: "dark",
           columns: "2",
           items: [
-            { icon: "seed", title: "Sourcing", text: "Cumin selected from the Unjha market to match your grade." },
-            { icon: "filter", title: "Cleaning & Sortex", text: "Machine cleaning with optional Sortex optical sorting." },
-            { icon: "package", title: "Export Packing", text: "Jute or PP bags in 10, 25 or 50 kg, marked to your needs." },
+            { icon: "cumin", title: "Sourcing", text: "Cumin selected from the Unjha market to match your grade." },
+            { icon: "cleaning", title: "Cleaning & Sortex", text: "Machine cleaning with optional Sortex optical sorting." },
+            { icon: "sack", title: "Export Packing", text: "Jute or PP bags in 10, 25 or 50 kg, marked to your needs." },
             { icon: "ship", title: "Shipping & Documents", text: "FCL or LCL from Mundra with export paperwork handled." },
           ],
         },
@@ -373,12 +376,13 @@ export const defaultPages: PageSeed[] = [
         data: {
           eyebrow: "From field to freight",
           title: "Handled With Care at Every Step",
+          decorImage: "/images/cumin-seed.webp",
           text: "Follow a lot of cumin from the Unjha market to the vessel at Mundra.",
           steps: [
-            { title: "Sourcing", text: "Lots are selected from the Unjha market based on appearance, aroma and the grade you need.", tag: "Unjha · North Gujarat", image: IMG.about },
-            { title: "Cleaning & Sorting", text: "Machine cleaning removes dust, stones and stalks. Sortex sorting removes discoloured seeds for the premium grade.", tag: "Machine · Sortex", image: IMG.texture },
-            { title: "Inspection & Packing", text: "Each lot is checked against the agreed specification and packed in jute or PP bags of 10, 25 or 50 kg.", tag: "Checked · Packed · Marked", image: IMG.p1 },
-            { title: "Loading at Mundra", text: "Cargo is stuffed into containers and shipped from Mundra Port with the export documents your destination needs.", tag: "FCL · LCL", image: IMG.banner },
+            { title: "Sourcing", text: "Lots are selected from the Unjha market based on appearance, aroma and the grade you need.", tag: "Unjha · North Gujarat", image: "/images/step-sourcing.jpg" },
+            { title: "Cleaning & Sorting", text: "Machine cleaning removes dust, stones and stalks. Sortex sorting removes discoloured seeds for the premium grade.", tag: "Machine · Sortex", image: "/images/step-cleaning.jpg" },
+            { title: "Inspection & Packing", text: "Each lot is checked against the agreed specification and packed in jute or PP bags of 10, 25 or 50 kg.", tag: "Checked · Packed · Marked", image: "/images/step-packing.jpg" },
+            { title: "Loading at Mundra", text: "Cargo is stuffed into containers and shipped from Mundra Port with the export documents your destination needs.", tag: "FCL · LCL", image: "/images/step-loading.jpg" },
           ],
         },
       },

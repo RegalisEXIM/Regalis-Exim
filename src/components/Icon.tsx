@@ -2,6 +2,14 @@ import type { SVGProps } from "react";
 
 const P: Record<string, React.ReactNode> = {
   seed: <><path d="M12 3c4 3 5.5 7 4.5 11S12 21 12 21s-3.5-3-4.5-7S8 6 12 3z" /><path d="M12 6v13M9.5 9.5 12 12l2.5-2.5M9.5 13.5 12 16l2.5-2.5" /></>,
+  // A small cluster of three cumin seeds, each with a lengthwise ridge and a tiny tail
+  cumin: <><path d="M2.5 13Q10.93 11.93 12 3.5Q3.57 4.57 2.5 13ZM3.93 11.58Q7.67 8.67 10.58 4.93M12 3.5l1.13 -1.13" /><path d="M11.5 12Q18.22 15.16 21.5 8.5Q14.78 5.34 11.5 12ZM13 11.48Q16.7 10.82 20 9.03M21.5 8.5l1.51 -0.53" /><path d="M3.5 21Q11.53 23.97 16.5 17Q8.47 14.03 3.5 21ZM5.45 20.4Q10.18 19.57 14.55 17.6M16.5 17l1.53 -0.47" /></>,
+  // Cumin cleaning & Sortex: seeds dropping from a hopper through a scan beam, with a sparkle
+  sortex: <><path d="M3 3h18l-6.5 7v2.5h-5V10z" /><path d="M2.5 16.5h4.5M17 16.5h4.5" /><path d="M9.6 14.6Q12.6 17.2 10.9 21Q7.9 18.4 9.6 14.6Z" /><path d="M13.4 17Q16.4 19.6 14.7 23Q11.7 20.4 13.4 17Z" /><path d="M19.6 18.2l.6 1.8 1.8.6-1.8.6-.6 1.8-.6-1.8-1.8-.6 1.8-.6z" /></>,
+  // Cumin cleaning machine: seeds into a hopper, angled sieve deck, impurities out left, clean seeds to a tray
+  cleaning: <><path d="M10 3.4Q10.6 1.5 12 1.3Q11.4 3.2 10 3.4Z" /><path d="M13.2 3.1Q14.3 1.8 15.7 2.1Q14.7 3.6 13.2 3.1Z" /><path d="M8 5h8l-2.5 3.2h-3z" /><path d="M10.5 8.2V11.2M13.5 8.2V11.6" /><path d="M4.5 10.4L19.5 12.6V14.6L4.5 12.4Z" /><path d="M7 12.8V18M17.5 14.4V18M7 16.4h10.5" /><path d="M4 12.8Q2.6 14.2 2.8 16.4M1.9 15.5l.9 1 .9-1" /><circle cx="2" cy="19.5" r="0.5" /><circle cx="4.3" cy="20.5" r="0.6" /><circle cx="2.4" cy="22" r="0.35" /><path d="M20 14.6Q21.5 15.6 21.3 17.4M20.4 16.6l.9.9.9-1" /><path d="M16.2 20.2h7l-1.2 2h-4.6z" /><path d="M17.3 19.5Q18.5 18.4 19.7 19.2Q18.5 20.1 17.3 19.5Z" /><path d="M19.9 19.3Q21.1 18.2 22.3 19Q21.1 19.9 19.9 19.3Z" /></>,
+  // Export packing: an open, tied jute sack heaped with cumin, with a seed mark on the front
+  sack: <><path d="M7.6 10C5 12.6 4.2 16.2 5 20.4Q12 22.4 19 20.4C19.8 16.2 19 12.6 16.4 10" /><path d="M7.2 9.8l1.6 1 1.6-1 1.6 1 1.6-1 1.6 1 1.6-1" /><path d="M7.8 10.4C6.2 9.6 4.4 10.2 3.4 12.2M16.2 10.4C17.8 9.6 19.6 10.2 20.6 12.2" /><path d="M8 9.4C7.4 7.4 8.8 6.2 10 6.8C10.4 5 12.8 4.4 13.6 6.2C15 5.6 16.8 7 16 9.4" /><path d="M10 19.2Q15.1 17.63 14 12.4Q8.9 13.97 10 19.2ZM10.6 18.2L13.4 13.4" /></>,
   leaf: <><path d="M5 19c0-8 5-14 15-15-1 10-7 15-15 15z" /><path d="M5 19 14 10" /></>,
   sprout: <><path d="M12 21v-8" /><path d="M12 13c0-4-3-6-7-6 0 4 3 6 7 6zM12 11c0-4 3-7 7-7 0 4-3 7-7 7z" /></>,
   ship: <><path d="M3 15l2 5h14l2-5-9-3-9 3z" /><path d="M6 13V8h12v5M12 4v4M9 8V6h6v2" /></>,

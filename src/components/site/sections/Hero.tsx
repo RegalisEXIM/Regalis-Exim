@@ -39,6 +39,9 @@ export default function Hero({ d }: { d: Record<string, any> }) {
             ) : null}
           </div>
           {card ? (
+            <div className="hero-card-wrap">
+            {d.decorImage ? <img className="hero-seed hero-seed-back" src={d.decorImage} alt="" aria-hidden="true" /> : null}
+            {d.decorImage ? <img className="hero-seed hero-seed-front" src={d.decorImage} alt="" aria-hidden="true" /> : null}
             <div className="hero-card fade-in" key={i}>
               {card.eyebrow ? <div className="eyebrow">{card.eyebrow}</div> : null}
               <h3>{card.title}</h3>
@@ -62,6 +65,7 @@ export default function Hero({ d }: { d: Record<string, any> }) {
                   <button className="round-btn" aria-label="Next" onClick={() => setI((i + 1) % n)}><Icon name="arrowRight" /></button>
                 </div>
               ) : null}
+            </div>
             </div>
           ) : null}
         </div>

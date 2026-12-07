@@ -12,7 +12,7 @@ export default async function PanelLayout({ children }: { children: React.ReactN
   return (
     <div className="admin">
       <aside className="sidebar">
-        <Link href="/admin" className="brand"><img src="/images/logo.svg" alt="" /> <span>Admin panel</span></Link>
+        <Link href="/admin" className="brand"><img src="/images/logo-r.png" alt="" /> <span>Admin panel</span></Link>
         <Nav />
         <div className="side-foot">
           <div className="who">{admin.email}</div>

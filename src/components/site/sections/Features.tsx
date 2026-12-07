@@ -12,7 +12,11 @@ export default function Features({ d }: { d: Record<string, any> }) {
         const inner = (
           <>
             {theme === "numbered" ? <span className="num">{String(i + 1).padStart(2, "0")}</span> : null}
-            <div className="ico"><Icon name={it.icon} strokeWidth={1.2} /></div>
+            {it.iconImage ? (
+              <div className="ico ico-img"><img src={it.iconImage} alt="" /></div>
+            ) : (
+              <div className="ico"><Icon name={it.icon} strokeWidth={1.2} /></div>
+            )}
             <h3>{it.title}</h3>
             {it.text ? <p>{it.text}</p> : null}
           </>

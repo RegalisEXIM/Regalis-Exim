@@ -3,7 +3,7 @@ import { db, isSupabaseConfigured, MEDIA_BUCKET } from "./supabase";
 
 export const BUILT_IN_IMAGES = [
   "/images/hero-cumin.jpg", "/images/about-cumin.jpg", "/images/banner-cumin.jpg", "/images/texture-cumin.jpg",
-  "/images/product-sortex.jpg", "/images/product-machine.jpg", "/images/logo.svg",
+  "/images/product-sortex.jpg", "/images/product-machine.jpg", "/images/logo.svg", "/images/logo-r.png", "/images/favicon-r.png", "/images/r-mark.png", "/images/hero-cumin-green.jpg", "/images/about-cumin-golden.jpg", "/images/cumin-seed.webp", "/images/step-sourcing.jpg", "/images/step-cleaning.jpg", "/images/step-packing.jpg", "/images/step-loading.jpg", "/images/icon-cleaning.png",
 ].map((url) => ({ name: url.split("/").pop()!, url, builtIn: true }));
 
 export async function listMedia(includeBuiltIn = false) {
