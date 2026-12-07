@@ -405,7 +405,7 @@ export const defaultPages: PageSeed[] = [
           theme: "dark",
           columns: "4",
           items: [
-            { icon: "badge", title: "Specification-Led", text: "Grade, tolerances and inspection agreed in writing before you order." },
+            { icon: "specAward", title: "Specification-Led", text: "Grade, tolerances and inspection agreed in writing before you order." },
             { icon: "handshake", title: "Clear Communication", text: "Straight answers on availability, pricing and shipment schedules." },
             { icon: "package", title: "Flexible Packing", text: "Jute or PP bags in 10, 25 or 50 kg to suit your market." },
             { icon: "document", title: "Export-Ready", text: "Documents prepared for smooth customs clearance at your port." },
