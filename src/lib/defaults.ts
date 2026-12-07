@@ -8,8 +8,8 @@ const IMG = {
   about: "/images/about-cumin-golden.jpg",
   banner: "/images/banner-cumin.jpg",
   texture: "/images/texture-cumin.jpg",
-  p1: "/images/product-sortex.jpg",
-  p2: "/images/product-machine.jpg",
+  p1: "/images/product-sortex-bowl.jpg",
+  p2: "/images/product-machine-bowl.jpg",
 };
 
 export const defaultSettings: SiteSettings = {
@@ -368,6 +368,7 @@ export const defaultPages: PageSeed[] = [
           text: "Choose the grade that fits your market, then ask us for specifications and a quotation.",
           layout: "cards",
           limit: 0,
+          decor: true,
           cta: { label: "View All Products", href: "/products" },
         },
       },

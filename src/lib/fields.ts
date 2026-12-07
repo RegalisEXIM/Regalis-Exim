@@ -118,9 +118,11 @@ export const SECTION_TYPES: Record<string, SectionDef> = {
       { name: "text", label: "Intro text", type: "textarea" },
       { name: "layout", label: "Layout", type: "select", options: [{ value: "cards", label: "Cards" }, { value: "detailed", label: "Detailed with specifications" }] },
       { name: "limit", label: "How many to show (0 = all)", type: "number" },
+      { name: "decor", label: "Show scattered cumin seed decoration (card layout)", type: "boolean" },
+      { name: "decorImage", label: "Decoration seed image (optional)", type: "image" },
       cta("cta", "Button under the list"),
     ],
-    defaults: { layout: "cards", limit: 0 },
+    defaults: { layout: "cards", limit: 0, decor: true },
   },
   process: {
     label: "Process steps",
