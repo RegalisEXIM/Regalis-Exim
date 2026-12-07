@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
-import { Cinzel, Outfit } from "next/font/google";
+import localFont from "next/font/local";
 import { getSettings } from "@/lib/data";
 import "./globals.css";
 
-const cinzel = Cinzel({ subsets: ["latin"], variable: "--font-cinzel", weight: ["400", "500", "600", "700"], display: "swap" });
-const outfit = Outfit({ subsets: ["latin"], variable: "--font-outfit", weight: ["300", "400", "500", "600", "700"], display: "swap" });
+// Self-hosted copies of the Google Fonts Cinzel and Outfit (OFL), so builds never need to download them.
+const cinzel = localFont({ src: "./fonts/Cinzel.woff2", variable: "--font-cinzel", weight: "400 700", display: "swap" });
+const outfit = localFont({ src: "./fonts/Outfit.woff2", variable: "--font-outfit", weight: "300 700", display: "swap" });
 
 export async function generateMetadata(): Promise<Metadata> {
   const s = await getSettings();
