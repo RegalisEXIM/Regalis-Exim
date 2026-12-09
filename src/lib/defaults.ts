@@ -474,10 +474,10 @@ export const defaultPages: PageSeed[] = [
         data: {
           eyebrow: "How ordering works", title: "From Enquiry to Arrival", text: "A simple four-step process for every order.",
           steps: [
-            { title: "Enquiry", text: "Tell us the grade, quantity, packing and destination port you need.", tag: "Share your requirement", image: IMG.about },
-            { title: "Specification & Quote", text: "We confirm specifications, availability, price and shipment timing in writing.", tag: "Agreed in writing", image: IMG.texture },
-            { title: "Processing & Packing", text: "Your lot is cleaned, checked and packed to the agreed specification.", tag: "Cleaned · Checked · Packed", image: IMG.p2 },
-            { title: "Shipment & Documents", text: "Cargo is loaded at Mundra and documents are sent for clearance at your port.", tag: "Mundra Port", image: IMG.banner },
+            { title: "Enquiry", text: "Tell us the grade, quantity, packing and destination port you need.", tag: "Share your requirement", image: "/images/step-enquiry.jpg" },
+            { title: "Specification & Quote", text: "We confirm specifications, availability, price and shipment timing in writing.", tag: "Agreed in writing", image: "/images/step-specification-quote.jpg" },
+            { title: "Processing & Packing", text: "Your lot is cleaned, checked and packed to the agreed specification.", tag: "Cleaned · Checked · Packed", image: "/images/step-processing-packing.jpg" },
+            { title: "Shipment & Documents", text: "Cargo is loaded at Mundra and documents are sent for clearance at your port.", tag: "Mundra Port", image: "/images/step-shipment-documents.jpg" },
           ],
         },
       },

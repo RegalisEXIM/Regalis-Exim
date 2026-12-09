@@ -103,6 +103,43 @@ async function migrateMundraImage(sectionRows: any[]) {
   return out;
 }
 
+
+/* One-time content update: "How ordering works" step photos (keeps admin uploads).
+   The key includes the step list, so adding a step here re-runs it once. */
+const STEP_IMAGES: Record<string, string> = {
+  "enquiry": "/images/step-enquiry.jpg",
+  "specification & quote": "/images/step-specification-quote.jpg",
+  "processing & packing": "/images/step-processing-packing.jpg",
+  "shipment & documents": "/images/step-shipment-documents.jpg",
+};
+const ENQUIRY_MIGRATION_KEY = "migration-step-images:" + Object.keys(STEP_IMAGES).join("|");
+
+async function migrateEnquiryStep(sectionRows: any[]) {
+  const sb = db();
+  const out = [...sectionRows];
+  for (let i = 0; i < out.length; i++) {
+    const s = out[i];
+    if (s.type !== "process" || !Array.isArray(s.data?.steps)) continue;
+    let changed = false;
+    const steps = s.data.steps.map((st: any) => {
+      const img = st?.image;
+      const want = STEP_IMAGES[String(st?.title ?? "").trim().toLowerCase()];
+      if (want && img !== want && (!img || String(img).startsWith("/images/"))) {
+        changed = true;
+        return { ...st, image: want };
+      }
+      return st;
+    });
+    if (!changed) continue;
+    const data = { ...s.data, steps };
+    const { error } = await sb.from("sections").update({ data }).eq("id", s.id);
+    if (error) { console.error("[regalis] step image update failed:", error.message); return sectionRows; }
+    out[i] = { ...s, data };
+  }
+  await sb.from("settings").upsert({ key: ENQUIRY_MIGRATION_KEY, value: { at: new Date().toISOString() } });
+  return out;
+}
+
 async function loadSnapshot(): Promise<Snapshot> {
   if (!isSupabaseConfigured()) return defaultsSnapshot();
   try {
@@ -127,6 +164,7 @@ async function loadSnapshot(): Promise<Snapshot> {
     let sectionRows = sections.data ?? [];
     if (!rows.some((r) => r.key === BANNER_MIGRATION_KEY)) sectionRows = await migratePageBanners(sectionRows);
     if (!rows.some((r) => r.key === MUNDRA_MIGRATION_KEY)) sectionRows = await migrateMundraImage(sectionRows);
+    if (!rows.some((r) => r.key === ENQUIRY_MIGRATION_KEY)) sectionRows = await migrateEnquiryStep(sectionRows);
     if (!rows.some((r) => r.key === MIGRATION_KEY)) postRows = await migrateInsightCovers(postRows);
     return {
       source: "database",
@@ -145,7 +183,7 @@ async function loadSnapshot(): Promise<Snapshot> {
 }
 
 /** All public content, cached until something is changed in the admin panel. */
-export const getSnapshot = unstable_cache(loadSnapshot, ["site-snapshot-v31"], { tags: [CONTENT_TAG], revalidate: 3600 });
+export const getSnapshot = unstable_cache(loadSnapshot, ["site-snapshot-v35"], { tags: [CONTENT_TAG], revalidate: 3600 });
 
 export async function getSettings() {
   return (await getSnapshot()).settings;
