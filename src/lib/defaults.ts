@@ -141,7 +141,7 @@ export const defaultPosts: Post[] = [
     excerpt: "Both grades start from the same seed. The difference is how far the cleaning goes, and that decides where each grade fits best.",
     category: "Products",
     author: "Regalis Exim",
-    cover_url: IMG.texture,
+    cover_url: "/images/insight-machine-vs-sortex.jpg",
     published: true,
     published_at: "2026-11-20T09:00:00.000Z",
     content: `Cumin buyers usually choose between two export grades: **machine-cleaned** and **machine & Sortex-cleaned**. Both start from the same raw seed. The difference is how far the cleaning process goes.
@@ -173,7 +173,7 @@ Whichever grade you choose, agree the final tolerances (admixture, moisture, vol
     excerpt: "A small town in North Gujarat sits at the centre of the world's cumin supply. Here is why it matters to buyers.",
     category: "Origin",
     author: "Regalis Exim",
-    cover_url: IMG.about,
+    cover_url: "/images/insight-unjha.jpg",
     published: true,
     published_at: "2026-11-12T09:00:00.000Z",
     content: `India is the world's largest producer of cumin, and most of it is grown in **Gujarat and Rajasthan**. At the centre of that trade sits **Unjha**, a town in Mehsana district, North Gujarat.
@@ -201,7 +201,7 @@ Sourcing from Unjha gives export buyers access to the widest range of Indian cum
     excerpt: "Full container or shared container? How order size, cost and timing decide the right way to ship your cumin.",
     category: "Shipping",
     author: "Regalis Exim",
-    cover_url: IMG.banner,
+    cover_url: "/images/insight-mundra-fcl-lcl.jpg",
     published: true,
     published_at: "2026-11-05T09:00:00.000Z",
     content: `Mundra Port in Kutch, Gujarat is one of India's largest commercial ports and the natural gateway for cumin sourced from Unjha. When you ship, the first decision is **FCL or LCL**.
@@ -435,7 +435,7 @@ export const defaultPages: PageSeed[] = [
   {
     page: { slug: "products", title: "Products", published: true, position: 1, meta_title: "Cumin Seed Products | Regalis Exim", meta_description: "Machine-cleaned (99%) and Machine & Sortex-cleaned (99.5%) whole cumin seeds from India, packed in jute or PP bags." },
     sections: [
-      { type: "page_header", data: { eyebrow: "Products", title: "Export-Grade Cumin Seeds", text: "Whole cumin seeds from Unjha, Gujarat in two cleaning grades, packed to order and shipped from Mundra Port.", image: IMG.hero } },
+      { type: "page_header", data: { eyebrow: "Products", title: "Export-Grade Cumin Seeds", text: "Whole cumin seeds from Unjha, Gujarat in two cleaning grades, packed to order and shipped from Mundra Port.", image: "/images/banner-cumin-texture.jpg" } },
       { type: "products", data: { eyebrow: "Cumin seeds", title: "Choose Your Grade", text: "Final tolerances, inspection and availability are confirmed with each buyer before the order.", layout: "detailed", limit: 0 } },
       {
         type: "features",
@@ -454,7 +454,7 @@ export const defaultPages: PageSeed[] = [
   {
     page: { slug: "export-services", title: "Export Services", published: true, position: 2, meta_title: "Export Services | Regalis Exim", meta_description: "Sourcing, cleaning, packing, documentation and shipping of cumin seeds from Unjha via Mundra Port." },
     sections: [
-      { type: "page_header", data: { eyebrow: "Export services", title: "One Partner From Sourcing to Shipment", text: "We handle the steps between the Unjha market and your destination port, so you receive the grade you agreed.", image: IMG.texture } },
+      { type: "page_header", data: { eyebrow: "Export services", title: "One Partner From Sourcing to Shipment", text: "We handle the steps between the Unjha market and your destination port, so you receive the grade you agreed.", image: "/images/banner-cumin-texture.jpg" } },
       {
         type: "features",
         data: {
@@ -487,7 +487,7 @@ export const defaultPages: PageSeed[] = [
           eyebrow: "Mundra Port", title: "Shipping From Gujarat's Gateway Port",
           text: "**Mundra Port** in Kutch, Gujarat is one of India's largest commercial ports, with regular container services to the Middle East, Asia, Europe, Africa and the Americas.\n\nIts location, a short road journey from Unjha, keeps inland transport simple for cumin shipments.",
           bullets: [{ text: "Regular FCL and LCL services worldwide" }, { text: "Short inland haul from Unjha" }, { text: "20ft and 40ft containers" }],
-          image: IMG.banner, imageShape: "rounded", reverse: true, background: "mint",
+          image: "/images/export-mundra-port.jpg", imageShape: "rounded", reverse: true, background: "mint",
           buttons: [{ label: "Try the Shipping Calculator", href: "/shipping-calculator", style: "dark" }],
         },
       },
@@ -497,7 +497,7 @@ export const defaultPages: PageSeed[] = [
   {
     page: { slug: "shipping-calculator", title: "Shipping Calculator", published: true, position: 3, meta_title: "Cumin Shipping Calculator | Regalis Exim", meta_description: "Estimate bags, containers, transit time and freight for cumin seed shipments from Mundra Port." },
     sections: [
-      { type: "page_header", data: { eyebrow: "Shipping calculator", title: "Plan Your Cumin Shipment", text: "Estimate bags, containers and transit time for shipments from Mundra Port.", image: IMG.banner } },
+      { type: "page_header", data: { eyebrow: "Shipping calculator", title: "Plan Your Cumin Shipment", text: "Estimate bags, containers and transit time for shipments from Mundra Port.", image: "/images/banner-cumin-texture.jpg" } },
       {
         type: "shipping_calculator",
         data: {
@@ -530,7 +530,7 @@ export const defaultPages: PageSeed[] = [
   {
     page: { slug: "insights", title: "Insights", published: true, position: 4, meta_title: "Insights | Regalis Exim", meta_description: "Guides on cumin grades, sourcing from Unjha and shipping from Mundra Port." },
     sections: [
-      { type: "page_header", data: { eyebrow: "Insights", title: "Cumin Knowledge From the Source", text: "Guides on cumin grades, sourcing and shipping for importers, packers and traders.", image: IMG.hero } },
+      { type: "page_header", data: { eyebrow: "Insights", title: "Cumin Knowledge From the Source", text: "Guides on cumin grades, sourcing and shipping for importers, packers and traders.", image: "/images/banner-cumin-texture.jpg" } },
       { type: "insights", data: { eyebrow: "Latest posts", title: "Read the Latest", limit: 0, showSearch: true } },
       ctaBlock,
     ],
@@ -538,7 +538,7 @@ export const defaultPages: PageSeed[] = [
   {
     page: { slug: "faqs", title: "FAQs", published: true, position: 5, meta_title: "FAQs | Regalis Exim", meta_description: "Answers to common questions about our cumin seeds, ordering, packing and shipping." },
     sections: [
-      { type: "page_header", data: { eyebrow: "FAQs", title: "Frequently Asked Questions", text: "Everything buyers usually ask about our cumin, ordering and shipping.", image: IMG.texture } },
+      { type: "page_header", data: { eyebrow: "FAQs", title: "Frequently Asked Questions", text: "Everything buyers usually ask about our cumin, ordering and shipping.", image: "/images/banner-cumin-texture.jpg" } },
       { type: "faq", data: { eyebrow: "", title: "", category: "", limit: 0, groupByCategory: true } },
       ctaBlock,
     ],
@@ -546,7 +546,7 @@ export const defaultPages: PageSeed[] = [
   {
     page: { slug: "contact", title: "Contact", published: true, position: 6, meta_title: "Contact | Regalis Exim", meta_description: "Request a quotation for cumin seeds from Regalis Exim." },
     sections: [
-      { type: "page_header", data: { eyebrow: "Contact", title: "Request a Quote", text: "Tell us what you need and we will reply with specifications and a quotation.", image: IMG.hero } },
+      { type: "page_header", data: { eyebrow: "Contact", title: "Request a Quote", text: "Tell us what you need and we will reply with specifications and a quotation.", image: "/images/banner-cumin-texture.jpg" } },
       { type: "contact", data: { eyebrow: "Get in touch", title: "Send Us Your Requirement", text: "Share the grade, quantity, packing and destination port. The more detail you give, the faster we can quote.", showDetails: true, submitLabel: "Send Enquiry", successMessage: "Thank you. Your enquiry has been received and we will reply soon." } },
     ],
   },

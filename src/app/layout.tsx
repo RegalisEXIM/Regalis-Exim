@@ -22,8 +22,10 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${cinzel.variable} ${outfit.variable}`}>
-      <body>{children}</body>
+    // suppressHydrationWarning: browser extensions (Grammarly, password managers, ColorZilla...) add
+    // attributes to <html>/<body> before React loads, which otherwise triggers a hydration warning.
+    <html lang="en" className={`${cinzel.variable} ${outfit.variable}`} suppressHydrationWarning>
+      <body suppressHydrationWarning>{children}</body>
     </html>
   );
 }

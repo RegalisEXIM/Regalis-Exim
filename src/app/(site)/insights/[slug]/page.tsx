@@ -20,13 +20,16 @@ export default async function PostPage({ params }: Props) {
   const more = (await getPosts()).filter((x) => x.id !== post.id).slice(0, 3);
   return (
     <>
+      <div className="post-hero">
       <PageHeader
-        d={{ eyebrow: `${post.category ? post.category + " · " : ""}${fmtDate(post.published_at)}`, title: post.title, text: post.excerpt, image: post.cover_url }}
+        d={{ eyebrow: `${post.category ? post.category + " · " : ""}${fmtDate(post.published_at)}`, title: post.title, text: post.excerpt, image: "/images/banner-cumin-texture.jpg" }}
         crumbs={[{ label: "Insights", href: "/insights" }]}
       />
+      </div>
       <section className="section bg-white">
         <div className="container">
           <article className="article">
+            {post.cover_url ? <div className="article-cover"><img src={post.cover_url} alt={post.title} /></div> : null}
             <Markdown>{post.content}</Markdown>
             <div style={{ marginTop: 48, display: "flex", gap: 14, flexWrap: "wrap" }}>
               <Link href="/insights" className="btn btn-outline-dark">All insights</Link>

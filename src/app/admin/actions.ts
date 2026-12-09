@@ -224,7 +224,7 @@ export async function savePage(_prev: ActionState, fd: FormData): Promise<Action
   const tpl = String(fd.get("template") || "basic");
   if (tpl === "basic") {
     await sb.from("sections").insert([
-      { page_id: data.id, type: "page_header", position: 0, data: { eyebrow: d.title, title: d.title, text: "", image: "/images/hero-cumin.jpg" } },
+      { page_id: data.id, type: "page_header", position: 0, data: { eyebrow: d.title, title: d.title, text: "", image: "/images/banner-cumin-texture.jpg" } },
       { page_id: data.id, type: "rich_text", position: 1, data: { title: "", body: "Write your content here.", align: "left", background: "white" } },
       { page_id: data.id, type: "cta", position: 2, data: { eyebrow: "Work with us", title: "Let's Talk Cumin", text: "Tell us your grade, volume and destination port.", primaryCta: { label: "Request a Quote", href: "/contact" }, image: "/images/banner-cumin.jpg" } },
     ]);
